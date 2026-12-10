@@ -1,6 +1,6 @@
 cask "neoanki2" do
-  version "1.0.373"
-  sha256 "c6df7f5cc950f81545cbe9833f97d5a07ceef0f44dfa6b16a6657907efda972e"
+  version "1.0.374"
+  sha256 "09c052e1359089bd9bb7d831585512fb11a2630d5f72e69ae97f269387a3c199"
 
   url "https://github.com/neoanki2/neoanki2/releases/download/v#{version}/NeoAnki2-#{version}-mac-universal.dmg"
   name "NeoAnki2"
