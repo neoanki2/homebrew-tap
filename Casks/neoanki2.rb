@@ -1,23 +1,11 @@
 cask "neoanki2" do
-  version "1.0.389"
-  sha256 "24fc3e834d73966c370875472f539f043a5aaacedd5699520643150795fa1c1b"
+  version "1.0.390"
+  sha256 "b2cc984ce31757318d8fdc35e483c1475ebac06d897d076419e5404251aaef6c"
 
   url "https://github.com/neoanki2/neoanki2/releases/download/v#{version}/NeoAnki2-#{version}-mac-universal.dmg"
   name "NeoAnki2"
   desc "Native, local-first spaced-repetition app with FSRS scheduling"
-  homepage "https://neoanki2.github.io/neoanki2/"
-
+  homepage "https://neoanki2.github.io/"
   depends_on macos: :sonoma
-
   app "NeoAnki2.app"
-
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/NeoAnki2.app"]
-  end
-
-  caveats <<~EOS
-    NeoAnki2 is currently ad-hoc signed and is not Apple-notarized. This cask
-    removes its quarantine attribute after installation so it can launch normally.
-  EOS
 end
